@@ -59,6 +59,13 @@ Escolha o exemplo Blink nos exemplos do Arduino, e clique em **upload**.
 
 Automaticamente a IDE vai enviar o .HEX para o browser.
 
+**Simulador**
+
+O led verde (13) deve ficar piscando confirmando que tudo deu certo.
+
+![blink_example](https://user-images.githubusercontent.com/515675/163715926-1ddc5d4d-2a3a-4bff-862e-3ca5eb4be416.gif)
+
+
 **Primeiro upload**
 
 [Windows] O primeiro upload, pode falhar devido ao servidor local não estar iniciado, apenas clique uma
