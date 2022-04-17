@@ -77,6 +77,14 @@ segunda vez em upload para enviar.
 
 Aqui você pode verificar se você está conectado coma IDE do Arduino.
 
+## Exemplos
+
+Estou preparando uma lista de exemplos, que podem ser utilizado na placa:
+
+https://github.com/ricardojlrufino/websim-examples-sketchbook
+
+PS: Se quiser contribuir pode adicionar novos exemplos, através de um PullRequest
+
 # Suporte
 
 Caso você tenha problemas na utilização você pode entrar em contato através do nosso canal do discord
