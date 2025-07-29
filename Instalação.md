@@ -1,4 +1,4 @@
-# Instalação
+# Instalação na IDE do Arduino
 
 A instalação é feita através do Gerenciador de Placas (ou Boards Manager), se você já instalou o ESP32 o processo é basicamente o mesmo.
 
